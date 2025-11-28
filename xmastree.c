@@ -6,7 +6,7 @@
 
 int main(void) {
     srand(time(NULL));
-    int height;
+    int height = 0;
     printf("Enter tree height: ");
     scanf("%d", &height);
 
@@ -51,3 +51,4 @@ int main(void) {
 
     return 0;
 }
+
