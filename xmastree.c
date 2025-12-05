@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
@@ -44,11 +43,12 @@ int main(void) {
             printf("*\n");
         }
 
-        printf("\n Merry Christmas!!!! (ignore the star string forming above the tree idk how to fix)");
+        printf("\n Merry Christmas!!!!");
         sleep(1);
     }
 
 
     return 0;
 }
+
 
