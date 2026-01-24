@@ -20,7 +20,7 @@ int main(void) {
     int num_colors = sizeof(colors) / sizeof(colors[0]);
 
     while (1) {
-        printf("\033[H\033[J");
+        printf("\033[H\033[2J");
 
         for (int i = 1; i <= height; i++) {
             int stars = (i * 2) - 1;
